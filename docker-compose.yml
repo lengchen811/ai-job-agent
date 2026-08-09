@@ -1,0 +1,15 @@
+# AI求职Agent系统 · 后端部署
+# 前置：backend/.env 已配置（含 LLM_PROVIDER 与 API Key），本项目用 SQLite（无需独立数据库）
+services:
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - ./backend/.env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data   # 持久化 RAG 索引等
+      - ./backend/career.db:/app/career.db   # 持久化 SQLite 数据库
+    restart: unless-stopped

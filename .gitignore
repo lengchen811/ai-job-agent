@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Env
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+
+# RAG 索引 / 数据
+data/
+
+# 本地/个人文件（简历分析、个人简历PDF等，勿上传）
+简历项目描述-量化指标.md
+*.pdf
+
+# 编辑器
+.vscode/
+.idea/
+
+# Test / build
+.pytest_cache/
+htmlcov/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+# 个人设计文档（含求职信息，不上传）
+AI求职Agent系统-实施计划与架构设计.md
+AI求职智能Agent系统设计说明书.md
